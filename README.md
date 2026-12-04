@@ -74,6 +74,14 @@ Coverage applies to the conversion module, not the entire application.
 
 ![Test Results](docs/evidence/UnitFlow_Test_Results.png)
 
+## Architecture Decision Records (ADRs)
+
+The following records document the key architectural decisions made during the development of UnitFlow.
+
+- [ADR-001: Separation of the Conversion Engine](docs/adr/ADR-001.md)
+- [ADR-002: Automated Node.js Testing](docs/adr/ADR-002.md)
+- [ADR-003: Client-Side Storage and Static Hosting](docs/adr/ADR-003.md)
+
 ## Architecture Diagrams
 
 ### Context Diagram

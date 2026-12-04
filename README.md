@@ -84,7 +84,7 @@ Coverage applies to the conversion module, not the entire application.
 
 ![Component Diagram](docs/02_Component.png)
 
-### Deployment Diagram — Local Environment
+### Deployment Diagram — Local and Production Environments
 
 ![Deployment Diagram](docs/03_Deployment.png)
 
@@ -92,9 +92,19 @@ Coverage applies to the conversion module, not the entire application.
 
 ![UnitFlow Interface](docs/evidence/UnitFlow_Interface.png)
 
-## Current Deployment Status
+## Deployment
 
-The application runs locally. Public deployment is pending.
+UnitFlow is successfully deployed on GitHub Pages using the main branch and root directory.
+
+- **Live Application:** https://smp588.github.io/UnitFlow/
+- **GitHub Repository:** https://github.com/SMP588/UnitFlow
+- **Hosting Platform:** GitHub Pages
+- **Deployment Status:** Successfully deployed
+- **Protocol:** HTTPS
+
+### Deployment Evidence
+
+![UnitFlow Deployment](docs/evidence/UnitFlow_Deployment.png)
 
 ## Academic Information
 
